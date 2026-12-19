@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Opal.Application/Opal.Application.csproj" />
+  <Project Path="Opal.Domain/Opal.Domain.csproj" />
+  <Project Path="Opal.Infrustructure/Opal.Infrustructure.csproj" />
+  <Project Path="Opal.Web/Opal.Web.csproj" />
+</Solution>
